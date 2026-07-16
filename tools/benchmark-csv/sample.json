@@ -1,0 +1,381 @@
+{
+    "value": [
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai",
+                    "dataset_version": "6370844230ea6fee22c0d46c7359d56e44e25ed5",
+                    "dataset_category": "expert_level_general_knowledge",
+                    "dataset_leaderboard": "general_knowledge"
+                },
+                "assetSpec": {
+                    "datasetFamily": "tau2_telecom",
+                    "datasetName": "tau2_telecom_inspectai",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "accuracy": 0.798246,
+                        "total_input_tokens": 25126016,
+                        "total_output_tokens": 832546,
+                        "total_reasoning_tokens": 0,
+                        "benchmark_run_cost_usd": 17.57
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "n_shot": "0",
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai",
+                    "dataset_version": "a9c3dfd6ce0d539f81339e004978d167cf682a8d",
+                    "dataset_category": "graduate_level_qa",
+                    "dataset_leaderboard": "qa"
+                },
+                "assetSpec": {
+                    "datasetFamily": "chembench",
+                    "datasetName": "chembench_inspect",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "accuracy": 0.638779,
+                        "total_input_tokens": 601437,
+                        "total_output_tokens": 21907016,
+                        "total_reasoning_tokens": 0,
+                        "benchmark_run_cost_usd": 66.08
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "n_shot": "0",
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai",
+                    "dataset_version": "1b4f3614d770a9ac2ded8995b6db9c46121bab39",
+                    "dataset_category": "general_knowledge_misc",
+                    "dataset_leaderboard": "reasoning"
+                },
+                "assetSpec": {
+                    "datasetFamily": "musr",
+                    "datasetName": "musr_inspect",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "accuracy": 0.631579,
+                        "total_input_tokens": 304763,
+                        "total_output_tokens": 552996,
+                        "total_reasoning_tokens": 0,
+                        "benchmark_run_cost_usd": 1.84
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "n_shot": "0",
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai",
+                    "dataset_version": "d0096af1ac960bbfc087fa6de368deaa47272e1d",
+                    "dataset_category": "graduate_level_qa",
+                    "dataset_leaderboard": "qa"
+                },
+                "assetSpec": {
+                    "datasetFamily": "frontierscience",
+                    "datasetName": "frontierscience_inspectai",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "accuracy": 0.44375,
+                        "total_input_tokens": 422064,
+                        "total_output_tokens": 2095018,
+                        "total_reasoning_tokens": 0,
+                        "benchmark_run_cost_usd": 6.54
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "n_shot": "0",
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai",
+                    "dataset_version": "05b5feb8afe0b97a1452b6d8f1503c28888291a8",
+                    "dataset_category": "code_generation",
+                    "dataset_leaderboard": "coding"
+                },
+                "assetSpec": {
+                    "datasetFamily": "livecodebench_medium",
+                    "datasetName": "livecodebench_medium",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "accuracy": 0.328358,
+                        "total_input_tokens": 68593,
+                        "total_output_tokens": 642948,
+                        "total_reasoning_tokens": 0,
+                        "benchmark_run_cost_usd": 1.97
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "n_shot": "0",
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_cost",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai"
+                },
+                "assetSpec": {
+                    "datasetFamily": "synthetic",
+                    "datasetName": "synthetic",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "input_token_cost_per_1M_tokens": 0.6,
+                        "output_token_cost_per_1M_tokens": 3,
+                        "total_cost_per_1M_tokens": 1.2,
+                        "quality_benchmark_cost": 110.79
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "deployment_category": "maas",
+                    "disclaimer": "Cost Calculation is indicative and may vary based on the actual usage and configuration.",
+                    "additional_info": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/",
+                    "currency": "USD",
+                    "input_output_token_ratio": "3:1",
+                    "input_token_weightage_per_million": "750000",
+                    "output_token_weightage_per_million": "250000"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai",
+                    "dataset_version": "9ee07bd481feebf959a6b59d61ea57bdcf30964d",
+                    "dataset_category": "general_knowledge_misc",
+                    "dataset_leaderboard": "reasoning"
+                },
+                "assetSpec": {
+                    "datasetFamily": "bigbench_hard",
+                    "datasetName": "bigbench_hard",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "accuracy": 0.920725,
+                        "total_input_tokens": 137407,
+                        "total_output_tokens": 1218893,
+                        "total_reasoning_tokens": 0,
+                        "benchmark_run_cost_usd": 3.74
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "n_shot": "0",
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai",
+                    "dataset_version": "78dceb21430359efa05c235324e10523453d7d2f",
+                    "dataset_category": "code_generation",
+                    "dataset_leaderboard": "coding"
+                },
+                "assetSpec": {
+                    "datasetFamily": "bigcodebench",
+                    "datasetName": "bigcodebench_instruct",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "accuracy": 0.490018,
+                        "total_input_tokens": 169277,
+                        "total_output_tokens": 2789388,
+                        "total_reasoning_tokens": 0,
+                        "benchmark_run_cost_usd": 8.47
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "n_shot": "0",
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai",
+                    "dataset_version": "90b8e5be2b1d3d2dbfe016cdab47981150600c4a",
+                    "dataset_category": "graduate_level_qa",
+                    "dataset_leaderboard": "qa"
+                },
+                "assetSpec": {
+                    "datasetFamily": "gpqa",
+                    "datasetName": "gpqa",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "accuracy": 0.881481,
+                        "total_input_tokens": 63045,
+                        "total_output_tokens": 2041176,
+                        "total_reasoning_tokens": 0,
+                        "benchmark_run_cost_usd": 6.16
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "n_shot": "0",
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "1",
+                    "fewshot_split": "None"
+                }
+            }
+        },
+        {
+            "annotations": {
+                "tags": {
+                    "azure_model_name": "Kimi-K2.5",
+                    "evaluation_type": "text_generation",
+                    "task": "chat-completion",
+                    "azure_latest_model_asset_id": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "azure_latest_model_version": "1",
+                    "azure_registry_name": "azureml-moonshotai",
+                    "dataset_version": "b073edc39361c7b8115dec97a3ce169949674e4d",
+                    "dataset_category": "code_generation",
+                    "dataset_leaderboard": "coding"
+                },
+                "assetSpec": {
+                    "datasetFamily": "livecodebench",
+                    "datasetName": "livecodebench",
+                    "modelName": "Kimi-K2.5",
+                    "modelVersion": "1",
+                    "modelAssetId": "azureml://registries/azureml-moonshotai/models/Kimi-K2.5/versions/1",
+                    "metrics": {
+                        "accuracy": 0.761468,
+                        "total_input_tokens": 67855,
+                        "total_output_tokens": 378315,
+                        "total_reasoning_tokens": 0,
+                        "benchmark_run_cost_usd": 1.18
+                    }
+                }
+            },
+            "properties": {
+                "properties": {
+                    "n_shot": "0",
+                    "evaluation_sampling_ratio": "1",
+                    "evaluation_split": "None",
+                    "fewshot_sampling_ratio": "0.1",
+                    "fewshot_split": "None"
+                }
+            }
+        }
+    ]
+}
